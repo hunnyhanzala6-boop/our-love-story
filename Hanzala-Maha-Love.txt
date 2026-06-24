@@ -1,0 +1,12 @@
+Hanzala-Maha-Love
+│
+├── index.html
+├── style.css
+├── script.js
+├── music.mp3
+│
+└── images
+      1.jpg
+      2.jpg
+      3.jpg
+      ...
